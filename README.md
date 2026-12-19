@@ -150,8 +150,8 @@ func main() {
 <table>
   <tr>
     <td rowspan="2" width="60%" valign="top">
-      <a href="https://amcg.daruks.com/api/open?id=1795359661&s=jp">
-		  <img src="https://amcg.daruks.com/api/album?id=1795359661&amp;theme=dark&amp;badge=0&amp;country=jp&amp;suffix=1" alt="Album">
+      <a href="https://amcg.daruks.com/api/open?id=1896397416&s=jp">
+		  <img src="https://amcg.daruks.com/api/album?id=1896397416&amp;theme=dark&amp;badge=0&amp;country=jp&amp;suffix=1" alt="Album">
 	  </a>
     </td>
     <td width="40%">
