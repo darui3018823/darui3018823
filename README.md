@@ -155,8 +155,8 @@ func main() {
 	  </a>
     </td>
     <td width="40%">
-      <a href="https://amcg.daruks.com/api/open?id=6782824353&amp;s=us&amp;i=6782824537">
-		  <img src="https://amcg.daruks.com/api/card?title=Rekindled&amp;artist=Metal+Scar+Radio%2C+Alec+Justice%2C+Keep+Close+%26+Chapters&amp;album=Contingency+Contract+Re-Ignition+Experimental+Operation+%28Original+Soundtrack%29+-+EP&amp;artwork=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic211%2Fv4%2F0f%2Ffd%2F10%2F0ffd10c4-d85f-4952-f3d9-42d2563759b0%2F4711720313047.jpg%2F600x600bb.jpg&amp;year=2026&amp;dur=4%3A15&amp;theme=dark&amp;badge=1" alt="Rekindled">
+      <a href="https://amcg.daruks.com/api/open?id=1614180830&amp;s=jp&amp;i=1614180831">
+		  <img src="https://amcg.daruks.com/api/card?title=%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%9E%E3%82%A4%E3%83%BB%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB&amp;artist=Mrs.+GREEN+APPLE&amp;album=%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%9E%E3%82%A4%E3%83%BB%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB+-+Single&amp;artwork=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic126%2Fv4%2Fda%2F89%2Fc8%2Fda89c8b3-c7ec-c3b0-ea2d-b251433eb9ee%2F22UMGIM18083.rgb.jpg%2F600x600bb.jpg&amp;year=2022&amp;dur=4%3A04&amp;theme=dark&amp;badge=1" alt="ニュー・マイ・ノーマル">
 	  </a>
     </td>
   </tr>
